@@ -20,13 +20,13 @@ GitHub Username: eldanamekbib27
 Development Team 1
 Name: Haileamlak Basha
 GitHub Username:haileamlakbasha-ai
-Name: Elshaday Samuel
-GitHub Username: 
-
- Development Team 2
 Name: Lensa Dugassa
 GitHub Username: lensadugassa
-Name: 
+
+ Development Team 2
+Name: Ethanim Fikru
+GitHub Username: ethanimdev
+Name: Elshaday Samuel
 GitHub Username: 
 
 4. Tools and Technologies
