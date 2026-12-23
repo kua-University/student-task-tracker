@@ -1,4 +1,4 @@
-Student Task Management System
+  Student Task Management System
 
 1. Project Description
 
@@ -28,6 +28,8 @@ Name: Ethanim Fikru
 GitHub Username: ethanimdev
 Name: Elshaday Samuel
 GitHub Username: 
+##Sprint 1 Goal
+Implement the core functionality for adding, viewing, competing and deleting task. 
 
 4. Tools and Technologies
 
