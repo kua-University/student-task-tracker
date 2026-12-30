@@ -27,7 +27,7 @@ GitHub Username: lensadugassa
 Name: Ethanim Fikru
 GitHub Username: ethanimdev
 Name: Elshaday Samuel
-GitHub Username: 
+GitHub Username:elshu162127-lgtm 
 
 4. Tools and Technologies
 
